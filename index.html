@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08090b">
+
+  <title>GoaSecretVibe | Private Goa Community 18+</title>
+
+  <meta name="description" content="GoaSecretVibe is a private 18+ community for adults visiting Goa. Discover people, connect and explore your Goa vibe.">
+  <meta name="robots" content="index, follow">
+
+  <style>
+    :root {
+      --bg: #08090b;
+      --surface: #121318;
+      --surface2: #191a22;
+      --gold: #d9b65c;
+      --gold-light: #f4d98a;
+      --purple: #8739c9;
+      --text: #f8f6f1;
+      --muted: #aaa9b4;
+      --border: rgba(217,182,92,.22);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+      line-height: 1.7;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    button { font: inherit; }
+
+    .container {
+      width: min(1120px, 91%);
+      margin: auto;
+    }
+
+    /* NAVIGATION */
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(8,9,11,.94);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .navbar {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .brand-icon {
+      width: 45px;
+      height: 45px;
+      border: 1px solid var(--gold);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: var(--gold-light);
+      font-size: 23px;
+      background: radial-gradient(circle, #49300d, #111);
+      box-shadow: 0 0 18px #d9b65c30;
+    }
+
+    .brand span { color: var(--gold-light); }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .nav-links a {
+      font-size: 13px;
+      color: var(--muted);
+      transition: .2s;
+    }
+
+    .nav-links a:hover { color: var(--gold-light); }
+
+    .nav-cta {
+      padding: 10px 18px;
+      background: var(--gold);
+      color: #17120a !important;
+      border-radius: 25px;
+      font-weight: 800;
+    }
+
+    .menu-btn {
+      display: none;
+      color: var(--gold-light);
+      background: none;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 7px 12px;
+      font-size: 23px;
+      cursor: pointer;
+    }
+
+    /* HERO */
+
+    .hero {
+      min-height: 570px;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      background:
+        linear-gradient(90deg, rgba(8,9,11,.96), rgba(8,9,11,.62)),
+        radial-gradient(ellipse at 80% 40%, #69328b80, transparent 45%),
+        radial-gradient(ellipse at 75% 90%, #a75b1680, transparent 45%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero:after {
+      content: "";
+      position: absolute;
+      width: 390px;
+      height: 390px;
+      border-radius: 50%;
+      border: 1px solid #d9b65c35;
+      right: -100px;
+      top: 90px;
+      box-shadow: 0 0 100px #8739c930;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 90px 0;
+      max-width: 720px;
+    }
+
+    .eyebrow {
+      color: var(--gold-light);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: clamp(42px, 7vw, 76px);
+      line-height: 1.08;
+      margin: 22px 0;
+      letter-spacing: -2px;
+    }
+
+    h1 span {
+      color: var(--gold-light);
+      display: block;
+    }
+
+    .hero p {
+      color: #c3bfca;
+      max-width: 570px;
+      font-size: 17px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 32px;
+    }
+
+    .btn {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      padding: 13px 24px;
+      border-radius: 30px;
+      font-weight: 800;
+      font-size: 14px;
+      transition: .2s;
+    }
+
+    .btn-gold {
+      background: linear-gradient(120deg, var(--gold), var(--gold-light));
+      color: #17120a;
+    }
+
+    .btn-outline {
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+    }
+
+    .btn:hover { transform: translateY(-2px); }
+
+    .age-pill {
+      display: inline-block;
+      margin-top: 27px;
+      color: var(--gold-light);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 5px 13px;
+      font-size: 12px;
+      letter-spacing: 2px;
+    }
+
+    /* FEATURES */
+
+    .features {
+      padding: 75px 0;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 38px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(27px, 4vw, 39px);
+      margin: 10px 0;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .feature-card {
+      padding: 27px;
+      background: linear-gradient(145deg, #1a1a22, #101115);
+      border: 1px solid var(--border);
+      border-radius: 17px;
+    }
+
+    .feature-icon {
+      font-size: 29px;
+      margin-bottom: 12px;
+    }
+
+    .feature-card h3 { margin-bottom: 8px; }
+
+    .feature-card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* CONTENT SECTIONS */
+
+    .content-section {
+      padding: 65px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .content-section h2 {
+      color: var(--gold-light);
+      font-size: 32px;
+      margin-bottom: 8px;
+    }
+
+    .content-section h3 {
+      color: var(--text);
+      font-size: 19px;
+      margin: 27px 0 8px;
+    }
+
+    .content-section p,
+    .content-section li {
+      color: #c2c0c9;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .content-section ul {
+      padding-left: 23px;
+      margin: 12px 0;
+    }
+
+    .updated {
+      color: var(--gold) !important;
+      font-size: 12px !important;
+      letter-spacing: 1px;
+      margin: 8px 0 24px !important;
+    }
+
+    .info-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-top: 20px;
+    }
+
+    .email-link {
+      color: var(--gold-light);
+      font-weight: 700;
+      text-decoration: underline;
+      overflow-wrap: anywhere;
+    }
+
+    .delete-btn {
+      display: inline-block;
+      margin: 15px 0;
+      background: var(--gold);
+      color: #17120a;
+      padding: 13px 22px;
+      border-radius: 25px;
+      font-weight: 800;
+    }
+
+    .notice {
+      border-left: 3px solid var(--gold);
+      padding: 15px 18px;
+      background: #d9b65c10;
+      margin: 20px 0;
+      color: #ded9ca;
+      font-size: 14px;
+    }
+
+    /* FOOTER */
+
+    footer {
+      background: #050608;
+      border-top: 1px solid var(--border);
+      padding: 45px 0 25px;
+    }
+
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      gap: 35px;
+      flex-wrap: wrap;
+      padding-bottom: 30px;
+    }
+
+    .footer-brand p {
+      color: var(--muted);
+      max-width: 330px;
+      margin-top: 12px;
+      font-size: 13px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .footer-links a {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .footer-links a:hover { color: var(--gold-light); }
+
+    .copyright {
+      border-top: 1px solid #ffffff13;
+      padding-top: 20px;
+      color: #85838e;
+      text-align: center;
+      font-size: 12px;
+    }
+
+    /* MOBILE */
+
+    @media(max-width: 760px) {
+      .menu-btn { display: block; }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        right: 0;
+        padding: 22px 5%;
+        background: #101116;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 17px;
+      }
+
+      .nav-links.open { display: flex; }
+
+      .nav-links a { font-size: 15px; }
+
+      .hero { min-height: 520px; }
+
+      .hero-content { padding: 65px 0; }
+
+      .feature-grid { grid-template-columns: 1fr; }
+
+      .content-section { padding: 48px 0; }
+
+      .content-section h2 { font-size: 27px; }
+
+      .footer-top { flex-direction: column; }
+    }
+
+    @media(prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *:before, *:after { transition: none !important; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container navbar">
+
+    <a href="#home" class="brand">
+      <div class="brand-icon">♛</div>
+      <div>GOA <span>SECRETVIBE</span></div>
+    </a>
+
+    <button class="menu-btn" id="menuBtn"
+      aria-label="Open navigation" aria-expanded="false">☰</button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#privacy">Privacy Policy</a>
+      <a href="#terms">Terms</a>
+      <a href="#delete-account">Delete Account</a>
+      <a href="#contact" class="nav-cta">Contact Us</a>
+    </nav>
+
+  </div>
+</header>
+
+<main>
+
+  <!-- HOME -->
+
+  <section class="hero" id="home">
+    <div class="container hero-content">
+
+      <div class="eyebrow">Your Goa. Your People. Your Vibe.</div>
+
+      <h1>
+        Discover Your
+        <span>Goa SecretVibe.</span>
+      </h1>
+
+      <p>
+        A private community for adults visiting or interested in Goa.
+        Discover people, connect with like-minded adults and
+        explore your own Goa experience.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#about" class="btn btn-gold">Explore Community</a>
+        <a href="#privacy" class="btn btn-outline">Privacy & Safety</a>
+      </div>
+
+      <div class="age-pill">STRICTLY 18+ COMMUNITY</div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+
+  <section class="features" id="about">
+    <div class="container">
+
+      <div class="section-heading">
+        <div class="eyebrow">Welcome to GoaSecretVibe</div>
+        <h2>More Than Just a Community</h2>
+        <p>
+          A private social experience designed for adults
+          who want to connect while exploring Goa.
+        </p>
+      </div>
+
+      <div class="feature-grid">
+
+        <div class="feature-card">
+          <div class="feature-icon">🌴</div>
+          <h3>Discover People</h3>
+          <p>
+            Explore community profiles and connect with
+            adults who share your interests.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">💬</div>
+          <h3>Private Connections</h3>
+          <p>
+            Connect and communicate through available
+            community interaction features.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">📍</div>
+          <h3>Explore Goa</h3>
+          <p>
+            Select North Goa or South Goa as your
+            preferred region.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PRIVACY POLICY -->
+
+  <section class="content-section" id="privacy">
+    <div class="container">
+
+      <div class="eyebrow">Legal Information</div>
+      <h2>Privacy Policy</h2>
+      <p class="updated">Effective Date: November 30, 2026</p>
+
+      <p>
+        Welcome to GoaSecretVibe. We respect your privacy
+        and are committed to protecting your personal
+        information. This Privacy Policy explains how we
+        collect, use, store and protect your information
+        when you use our mobile application.
+      </p>
+
+      <p>
+        GoaSecretVibe is an adults-only community platform
+        for people visiting or interested in Goa.
+        The app is intended only for individuals aged
+        18 years or older.
+      </p>
+
+      <h3>1. Information We Collect</h3>
+      <p>Depending on the features you use, we may collect:</p>
+      <ul>
+        <li><strong>Mobile Number:</strong> For account registration,
+          login and OTP verification.</li>
+        <li><strong>Profile Information:</strong> Information you
+          provide while creating or updating your profile.</li>
+        <li><strong>Photos and Content:</strong> Photos, posts,
+          comments and other content you choose to upload.</li>
+        <li><strong>Region Preference:</strong> Your selected region,
+          such as North Goa or South Goa.</li>
+        <li><strong>Messages:</strong> Private messages exchanged
+          through the app, where this feature is available.</li>
+        <li><strong>Technical Information:</strong> Basic device,
+          app usage and diagnostic information needed to
+          operate and improve the service.</li>
+      </ul>
+
+      <h3>2. Location Information</h3>
+      <p>
+        We do not use GPS tracking to determine your precise
+        location. North Goa and South Goa are user-selected
+        regions. Your region preference is used to support
+        the community experience.
+      </p>
+
+      <h3>3. How We Use Your Information</h3>
+      <ul>
+        <li>Create and manage your account.</li>
+        <li>Verify your mobile number.</li>
+        <li>Display your profile and content according to app settings.</li>
+        <li>Enable community interactions and communication.</li>
+        <li>Provide notifications and service updates.</li>
+        <li>Detect fake accounts, fraud, abuse and policy violations.</li>
+        <li>Improve app performance, safety and user experience.</li>
+      </ul>
+
+      <h3>4. Phone Number Privacy</h3>
+      <p>
+        Your registered mobile number is used for account
+        authentication and related services. We do not
+        publicly display your phone number to other users.
+      </p>
+
+      <h3>5. Photos, Posts and User Content</h3>
+      <p>
+        You are responsible for the content you upload
+        or share. Do not upload illegal, abusive,
+        non-consensual or otherwise prohibited content.
+        We may review, restrict or remove content that
+        violates our policies.
+      </p>
+
+      <h3>6. Sharing of Information</h3>
+      <p>
+        We do not sell your personal information.
+        Information may be shared with service providers
+        who help us operate the app, such as authentication,
+        hosting, database and notification providers,
+        or when required by law or necessary to protect
+        users and our services.
+      </p>
+
+      <h3>7. Data Storage and Security</h3>
+      <p>
+        We use appropriate technical and organizational
+        measures to protect your information against
+        unauthorized access, loss, misuse or disclosure.
+        However, no online service can guarantee
+        absolute security.
+      </p>
+
+      <h3>8. Data Retention and Account Deletion</h3>
+      <p>
+        We retain information for as long as necessary
+        to provide our services, meet legal obligations,
+        resolve disputes and enforce our policies.
+      </p>
+      <p>
+        You may request account deletion and deletion
+        of associated personal information by contacting
+        us using the email address provided below.
+        Some information may be retained where legally
+        required or necessary for legitimate safety
+        and security purposes.
+      </p>
+      <p>
+        Visit our <a href="#delete-account" class="email-link">
+        Account Deletion page</a> for instructions.
+      </p>
+
+      <h3>9. Children's Privacy</h3>
+      <p>
+        GoaSecretVibe is strictly for adults aged 18 and
+        above. We do not knowingly permit individuals
+        under 18 to use the service. If we become aware
+        that an underage individual has created an account,
+        we may take steps to remove the account and
+        associated information.
+      </p>
+
+      <h3>10. Third-Party Services</h3>
+      <p>
+        Our app may rely on third-party services for
+        authentication, hosting, analytics or other
+        operational purposes. These providers may process
+        information according to their own privacy
+        policies and applicable agreements.
+      </p>
+
+      <h3>11. Changes to This Privacy Policy</h3>
+      <p>
+        We may update this Privacy Policy from time
+        to time. Any updated version will be published
+        on this page with a revised effective date.
+      </p>
+
+      <h3>12. Contact Us</h3>
+      <p>
+        For privacy-related questions, account deletion
+        requests or complaints, contact:
+      </p>
+
+      <div class="info-card">
+        <p><strong>App Name:</strong> GoaSecretVibe</p>
+        <p><strong>Developer:</strong> GoaSecretVibe</p>
+        <p><strong>Email:</strong>
+          <a class="email-link"
+             href="mailto:kovelyratechnologies@gmail.com">
+            kovelyratechnologies@gmail.com
+          </a>
+        </p>
+        <p><strong>Country:</strong> India</p>
+      </div>
+
+      <p style="margin-top:20px">
+        By using GoaSecretVibe, you acknowledge that you
+        have read this Privacy Policy.
+      </p>
+
+    </div>
+  </section>
+
+  <!-- TERMS -->
+
+  <section class="content-section" id="terms">
+    <div class="container">
+
+      <div class="eyebrow">Community Guidelines</div>
+      <h2>Terms & Conditions</h2>
+      <p class="updated">Effective Date: November 30, 2026</p>
+
+      <p>
+        Welcome to GoaSecretVibe. By accessing or using
+        our application, you agree to these Terms
+        and Conditions. Please read them carefully.
+      </p>
+
+      <h3>1. Eligibility</h3>
+      <p>
+        You must be at least 18 years old to register
+        for or use GoaSecretVibe. By using the app,
+        you confirm that you meet this age requirement.
+      </p>
+
+      <h3>2. Account Responsibility</h3>
+      <ul>
+        <li>Provide accurate information during registration.</li>
+        <li>Keep your login credentials and OTP private.</li>
+        <li>You are responsible for activity under your account.</li>
+        <li>Do not create fake or misleading accounts.</li>
+      </ul>
+
+      <h3>3. Community Conduct</h3>
+      <p>You agree not to:</p>
+      <ul>
+        <li>Harass, threaten or abuse other members.</li>
+        <li>Share illegal or non-consensual content.</li>
+        <li>Impersonate another person.</li>
+        <li>Spam, scam or deceive other members.</li>
+        <li>Share another person's private information without consent.</li>
+        <li>Use the service for unlawful activities.</li>
+      </ul>
+
+      <h3>4. User-Generated Content</h3>
+      <p>
+        You retain responsibility for the photos, posts,
+        comments and messages you submit. You must have
+        the necessary rights and permissions to share
+        your content.
+      </p>
+      <p>
+        We may restrict or remove content that violates
+        these Terms or applicable laws.
+      </p>
+
+      <h3>5. Privacy</h3>
+      <p>
+        Your use of GoaSecretVibe is also governed by
+        our Privacy Policy. Please read it to understand
+        how your information is handled.
+      </p>
+
+      <h3>6. Safety and Interactions</h3>
+      <p>
+        Users are responsible for their own decisions
+        and interactions with other members. Exercise
+        caution when communicating or meeting people
+        you discover through the app.
+      </p>
+      <p>
+        Do not share OTPs, passwords or sensitive
+        personal information with other users.
+      </p>
+
+      <h3>7. Account Suspension and Termination</h3>
+      <p>
+        We may suspend, restrict or terminate accounts
+        that violate these Terms, Community Rules
+        or applicable laws.
+      </p>
+
+      <h3>8. Service Availability</h3>
+      <p>
+        We aim to keep the service available and
+        functioning, but uninterrupted access cannot
+        be guaranteed. Features may change or become
+        temporarily unavailable.
+      </p>
+
+      <h3>9. Limitation of Liability</h3>
+      <p>
+        To the extent permitted by applicable law,
+        GoaSecretVibe is not responsible for user-generated
+        content, user conduct or interactions between
+        members. Nothing in these Terms excludes
+        liability that cannot legally be excluded.
+      </p>
+
+      <h3>10. Changes to These Terms</h3>
+      <p>
+        We may update these Terms from time to time.
+        Continued use of the app after updated Terms
+        are published constitutes acceptance of
+        the updated Terms, to the extent permitted
+        by applicable law.
+      </p>
+
+      <h3>11. Governing Law</h3>
+      <p>
+        These Terms are governed by the applicable
+        laws of India, subject to applicable
+        consumer protection and other legal rights.
+      </p>
+
+      <h3>12. Contact</h3>
+      <p>
+        Questions about these Terms can be sent to:
+        <a class="email-link"
+           href="mailto:kovelyratechnologies@gmail.com">
+          kovelyratechnologies@gmail.com
+        </a>
+      </p>
+
+    </div>
+  </section>
+
+  <!-- ACCOUNT DELETION -->
+
+  <section class="content-section" id="delete-account">
+    <div class="container">
+
+      <div class="eyebrow">Your Data, Your Choice</div>
+      <h2>Account Deletion</h2>
+      <p class="updated">GoaSecretVibe – Account & Data Deletion</p>
+
+      <p>
+        You have the right to request deletion of your
+        GoaSecretVibe account and associated personal
+        information.
+      </p>
+
+      <div class="info-card">
+        <h3 style="margin-top:0">How to Request Account Deletion</h3>
+
+        <p><strong>Step 1:</strong> Open your email application.</p>
+
+        <p><strong>Step 2:</strong> Send a request from your
+          registered email address, if available.</p>
+
+        <p><strong>Step 3:</strong> Include your registered
+          mobile number with country code (+91) so we
+          can identify and verify your account.</p>
+
+        <p><strong>Step 4:</strong> Write
+          "GoaSecretVibe Account Deletion Request"
+          in the subject line.</p>
+
+        <a class="delete-btn"
+           href="mailto:kovelyratechnologies@gmail.com?subject=GoaSecretVibe%20Account%20Deletion%20Request&body=Hello%20GoaSecretVibe%20Support%2C%0A%0AI%20request%20deletion%20of%20my%20GoaSecretVibe%20account.%0A%0ARegistered%20mobile%20number%20(with%20country%20code)%3A%20%0A%0AI%20understand%20that%20my%20identity%20may%20need%20to%20be%20verified.%0A%0AThank%20you.">
+          Request Account Deletion
+        </a>
+      </div>
+
+      <h3>What Happens After Your Request?</h3>
+      <p>
+        We will review your request and may contact
+        you to verify your identity before processing it.
+      </p>
+
+      <p>
+        Once verified, we will take steps to delete
+        your account and associated personal information,
+        subject to applicable legal requirements.
+      </p>
+
+      <h3>Data Retention</h3>
+      <p>
+        Certain information may be retained where
+        legally required or necessary for legitimate
+        safety, security, fraud prevention or dispute
+        resolution purposes.
+      </p>
+
+      <div class="notice">
+        Please do not include your password or OTP
+        in an account deletion request.
+      </div>
+
+      <p>
+        For assistance, contact:
+        <a class="email-link"
+           href="mailto:kovelyratechnologies@gmail.com">
+          kovelyratechnologies@gmail.com
+        </a>
+      </p>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+
+  <section class="content-section" id="contact">
+    <div class="container">
+
+      <div class="eyebrow">We Are Here to Help</div>
+      <h2>Contact & Support</h2>
+
+      <p>
+        Have a question, privacy concern, account issue
+        or feedback? Contact our support team.
+      </p>
+
+      <div class="info-card">
+        <h3 style="margin-top:0">GoaSecretVibe Support</h3>
+
+        <p><strong>App:</strong> GoaSecretVibe</p>
+        <p><strong>Country:</strong> India</p>
+
+        <p><strong>Support Email:</strong></p>
+
+        <a class="email-link"
+           href="mailto:kovelyratechnologies@gmail.com">
+          kovelyratechnologies@gmail.com
+        </a>
+
+        <div style="margin-top:22px">
+          <a class="btn btn-gold"
+             href="mailto:kovelyratechnologies@gmail.com?subject=GoaSecretVibe%20Support">
+            Email Support
+          </a>
+        </div>
+      </div>
+
+      <div class="notice">
+        GoaSecretVibe is a private community intended
+        strictly for adults aged 18 years and above.
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="container">
+
+    <div class="footer-top">
+
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <div class="brand-icon">♛</div>
+          <div>GOA <span>SECRETVIBE</span></div>
+        </a>
+
+        <p>
+          Discover Goa. Connect with people.
+          Experience your own vibe.
+          A private community for adults aged 18+.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#terms">Terms & Conditions</a>
+        <a href="#delete-account">Delete Account</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      © <span id="year">2026</span> GoaSecretVibe.
+      All rights reserved. | 18+ Only.
+    </div>
+
+  </div>
+</footer>
+
+<script>
+  const menuBtn = document.getElementById("menuBtn");
+  const navLinks = document.getElementById("navLinks");
+
+  menuBtn.addEventListener("click", () => {
+    const isOpen = navLinks.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", String(isOpen));
+    menuBtn.textContent = isOpen ? "✕" : "☰";
+  });
+
+  document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded", "false");
+      menuBtn.textContent = "☰";
+    });
+  });
+
+  document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
+
+</body>
+</html>
